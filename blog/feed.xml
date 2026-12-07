@@ -5,7 +5,47 @@
     <link>https://sv.beequation.com/blog/</link>
     <description>Nyheter, matteidéer och nya guider från Beequation.</description>
     <language>sv</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://sv.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Multiplicera tvåsiffriga tal i huvudet – metoder och facit</title>
+      <link>https://sv.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Lär dig multiplicera tvåsiffriga tal med huvudräkning. Fyra metoder, steg för steg, vanliga fel och åtta övningar med förklarat facit för vuxna.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://sv.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Mattekluringar med facit för elever som blir klara tidigt</title>
+      <link>https://sv.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Sex mattekluringar för förskoleklass och åk 1–6: färdiga uppgiftskort, stöd, följdfrågor och förklarat facit. Extrauppgifter att använda direkt i klassrummet.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://sv.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Gratis tillgängliga matteblad: stor stil och punktskrift</title>
+      <link>https://sv.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Välj gratis arbetsblad i matte med stor stil, läsvänlig layout eller svensk punktskrift. Praktiska råd om utskrift, taktila bilder, EPUB och facit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://sv.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Bli snabbare på huvudräkning: metoder och övningar för vuxna</title>
+      <link>https://sv.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Träna huvudräkning som vuxen med stegvis räkning, kompensation och dubbelt och hälften. Fem minuters daglig övning och tio uppgifter med förklarat facit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://sv.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
